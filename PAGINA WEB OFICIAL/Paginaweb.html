@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- TÍTULO que aparece en la pestaña del navegador -->
+  <title>KYS Style - Moda Elegante</title>
+
+  <!-- ESTILOS en CSS -->
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8fbff;
+      color: #222;
+    }
+    header{
+      background: #ff5a8b; /* Color de la barra de arriba */
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav{
+      background: #f5aac8;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav a{
+      text-decoration: none;
+      color: #ff5a8b;
+      font-weight: bold;
+    }
+    .section{
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .section h2{
+      color: #ff5a8b;
+      border-bottom: 2px solid #ff5a8b;
+      padding-bottom: 5px;
+    }
+    .grid{
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card{
+      border: 1px solid #eee;
+      border-radius: 10px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover{
+      transform: translateY(-5px);
+    }
+    .card img{
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+    .info{
+      padding: 15px;
+    }
+    .info h3{
+      margin: 0 0 10px;
+    }
+    .price{
+      font-weight: bold;
+      color: #444;
+    }
+    footer{
+      background: #ffe3ee;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <!-- CABECERA -->
+  <header>
+    <h1>OFERTA DE ROPA FEMENINA</h1>
+    <p>Moda femenina viste con estilo y distincion en cada ocasión </p>
+  </header>
+
+  <!-- MENÚ DE NAVEGACIÓN -->
+  <nav>
+    <a href="#blusas">Blusas</a>
+    <a href="#pantalones">Pantalones</a>
+    <a href="#vestidos">Vestidos</a>
+    <a href="#accesorios">Accesorios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- ================== BLUSAS ================== -->
+  <section class="section" id="blusas">
+    <h2>Blusas Elegantes</h2>
+    <div class="grid">
+
+      <!-- CADA TARJETA = UN PRODUCTO -->
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-23 at 22.27.59.jpeg" alt="Blusa satinada blanca">
+        <div class="info">
+          <h3>Blusa Satinada Blanca</h3>
+          <p class="price">Bs 170</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla </li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-23 at 22.33.51.jpeg" alt="Blusa negra formal">
+        <div class="info">
+          <h3>Blusa Negra Formal</h3>
+          <p class="price">Bs 170</p><details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-23 at 22.37.09.jpeg" alt="Blusa azul">
+        <div class="info">
+          <h3>Blusa Azul Elegante</h3>
+          <p class="price">Bs 170</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 14.30.06.jpeg" alt="Blusa roja">
+        <div class="info">
+          <h3>Blusa Roja Casual</h3>
+          <p class="price">Bs 150</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 14.30.07 (1).jpeg" alt="Blusa blanca formal">
+        <div class="info">
+          <h3>Blusa Verde Olivo Formal</h3>
+          <p class="price">Bs 115</p><details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <!-- Agrega más hasta llegar a 10 -->
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 14.30.07.jpeg" alt="Blusa amarilla">
+        <div class="info">
+          <h3>Blusa Amarilla Verano</h3>
+          <p class="price">Bs 105</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-23 at 22.43.41.jpeg" alt="Blusa gris">
+        <div class="info">
+          <h3>Blusa Gris Elegante</h3>
+          <p class="price">Bs 125</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 14.40.35.jpeg" alt="Blusa estampada">
+        <div class="info">
+          <h3>Blusa Estampada</h3>
+          <p class="price">Bs 135</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-23 at 22.46.27.jpeg" alt="Blusa rosa">
+        <div class="info">
+          <h3>Blusa Rosa Pastel</h3>
+          <p class="price">Bs 110</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+               
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-23 at 22.47.14.jpeg" alt="Blusa elegante celeste">
+        <div class="info">
+          <h3>Blusa Celeste Elegante</h3>
+          <p class="price">Bs 140</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-23 at 22.51.41.jpeg" alt="Blusa elegante celeste">
+        <div class="info">
+          <h3>Blusa Estanpado Elegante</h3>
+          <p class="price">Bs 140</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-23 at 22.53.25.jpeg" alt="Blusa elegante celeste">
+        <div class="info">
+          <h3>Blusa Beige Elegante</h3>
+          <p class="price">Bs 140</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>M,L,XL</li>
+                
+              </ul>
+          </details>
+        </div>
+    </div>
+  </section>
+
+  <!-- ================== PANTALONES ================== -->
+  <section class="section" id="pantalones">
+    <h2>Pantalones Elegantes</h2>
+    <div class="grid">
+      
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 07.08.10.jpeg" alt="Pantalón negro elegante">
+        <div class="info">
+          <h3>Pantalón Negro Elegante</h3>
+          <p class="price">Bs 180</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 06.49.21.jpeg"Pantalón beige formal">
+        <div class="info">
+          <h3>Pantalón Beige Formal</h3>
+          <p class="price">Bs 170</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+                
+              </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 07.08.07.jpeg" alt="Pantalón gris clásico">
+        <div class="info">
+          <h3>Pantalón Gris Clásico</h3>
+            <p class="price">Bs 170</p>
+            <details> 
+              <summary>Aga clic para ver mas detalles </summary>
+                <p>Mas especificaciones</p>
+                <ul>
+                  <li>Talla</li>
+                  <li>38 a 46</li>
+                  
+                </ul>
+            </details>
+     </div>
+    </div>
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 14.40.39.jpeg" alt="Pantalón beige formal">
+        <div class="info">
+          <h3>Pantalón Rosa Formal</h3>
+          <p class="price">Bs 170</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+      <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 14.40.40.jpeg" alt="Pantalón beige formal">
+      <div class="info">
+        <h3>Pantalón Verde Olivo Formal</h3>
+        <p class="price">Bs 170</p>
+        <details> 
+          <summary>Aga clic para ver mas detalles </summary>
+            <p>Mas especificaciones</p>
+            <ul>
+              <li>Talla</li>
+              <li>38 a 46</li>
+              
+            </ul>
+        </details>
+        </div>
+    </div>
+<div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-26 at 14.53.02.jpeg" alt="Pantalón beige formal">
+        <div class="info">
+          <h3>Pantalón Celeste Elegante</h3>
+          <p class="price">Bs 170</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+<div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 16.39.40.jpeg"Pantalón beige formal">
+        <div class="info">
+          <h3>Pantalón Azul Marino Formal</h3>
+          <p class="price">Bs 180</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+<div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-26 at 14.49.53.jpeg"Pantalón blanco formal">
+        <div class="info">
+          <h3>Pantalón Blanco Formal</h3>
+          <p class="price">Bs 170</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+<div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 07.31.58 (1).jpeg" alt="Pantalón beige formal">
+        <div class="info">
+          <h3>Pantalón Rojo Formal</h3>
+          <p class="price">Bs 170</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 07.31.58.jpeg" alt="Pantalón beige formal">
+        <div class="info">
+          <h3>Pantalón Amarillo Formal</h3>
+          <p class="price">Bs 170</p><details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+              
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 07.36.59.jpeg" alt="Pantalón beige formal">
+        <div class="info">
+          <h3>Pantalón Lila Formal</h3>
+          <p class="price">Bs 170</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+<div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 07.33.22.jpeg" alt="Pantalón beige formal">
+        <div class="info">
+          <h3>Pantalón Cafe Formal</h3>
+          <p class="price">Bs 170</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>38 a 46</li>
+                
+              </ul>
+          </details>
+          
+          </div>
+    </div>
+
+
+  </section>
+
+  <!-- ================== VESTIDOS ================== -->
+<section class="section" id="vestidos">
+    <h2>Vestidos Elegantes</h2>
+    <div class="grid">
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 20.26.48.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido azul formal</h3>
+          <p class="price">Bs 180</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL,</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 20.26.48 (1).jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido negro formal</h3>
+          <p class="price">Bs 315</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 20.26.47.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vesido rojo formal</h3>
+          <p class="price">Bs 500</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 17.00.39.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido negro casual </h3>
+          <p class="price">Bs 350</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-08-24 at 20.37.41.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido blanco elegante</h3>
+          <p class="price">Bs 350</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 17.00.35.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido celeste</h3>
+          <p class="price">Bs 300</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+               
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-26 at 15.14.04.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido rosa palo</h3>
+          <p class="price">Bs 280</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+               
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-30 at 16.39.40.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido verde salvia</h3>
+          <p class="price">Bs 250</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-10-01 at 15.37.34 (1).jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido dorado</h3>
+          <p class="price">Bs 400</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-26 at 15.18.28.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido amarillo elegante</h3>
+          <p class="price">Bs 380</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-10-01 at 15.37.34.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido naranja </h3>
+          <p class="price">Bs 399</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+    <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-26 at 15.20.31.jpeg" alt="vestidos">
+        <div class="info">
+          <h3>vestido morado</h3>
+          <p class="price">Bs 600</p>
+          <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+              <p>Mas especificaciones</p>
+              <ul>
+                <li>Talla</li>
+                <li>S,P,M,XL</li>
+                
+              </ul>
+          </details>
+          </div>
+    </div>
+</section>
+
+  <!-- ==================ACCESORIOS ================== -->
+<section class="section" id="accesorios">
+    <h2>Accesrios</h2>
+      <!-- Accesorio 1 -->
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-09-26 at 15.31.57.jpeg"  alt="Bolso vino">
+        <h3>Bolso de mano</h3> 
+        <p class="precio">300bs</p>
+        <a href="https://wa.me/59174611347?text=Hola,%20quiero%20hacer%20una%20reserva" target="_blank">
+            <button style="background-color:hsl(150, 4%, 10%);color:white;padding:10px 20px;border:none;border-radius:5px;cursor:pointer;">
+            Reservar
+            </button>
+        </a>
+        <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+                <p>Mas especificaciones</p>
+                <ul>
+                    <li>Colores</li>
+                    <li>Rojo</li>
+                    <li>Azul</li>
+                </ul>
+        </details>
+      </div>
+
+        <!-- Accesorio 2 -->
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-10-03 at 13.37.06.jpeg" alt="Bolso negro">
+        <h3>Bolso de mano</h3>
+        <p class="precio">200bs</p>
+        <a href="https://wa.me/59174611347?text=Hola,%20quiero%20hacer%20una%20reserva" target="_blank">
+            <button style="background-color:hsl(150, 4%, 10%);color:white;padding:10px 20px;border:none;border-radius:5px;cursor:pointer;">
+            Reservar
+            </button>
+        </a>
+        <details> 
+        <summary>Aga clic para ver mas detalles </summary>
+            <p>Mas especificaciones</p>
+            <ul>
+                <li>Colores</li>
+                <li>Blanco</li>
+                <li>Negro</li>
+            </ul>
+        </details>
+      </div>
+
+        <!-- Accesorio 3 -->
+      <div class="card">
+        <img src="c:\Users\lorena\Documents\PAGINA WEB OFICIAL\Imagenes\WhatsApp Image 2025-10-03 at 13.37.06 (1).jpeg" alt="Bolso blanco">
+        <h3>Bolsos de mano</h3>
+        <p class="precio">150bs</p>
+        <a href="https://wa.me/59174611347?text=Hola,%20buenas%20tardes%20?" target="_blank">
+            <button style="background-color:hsl(150, 4%, 10%);color:white;padding:10px 20px;border:none;border-radius:5px;cursor:pointer;">
+            Reservar
+            </button>
+        </a>
+        <details> 
+            <summary>Aga clic para ver mas detalles </summary>
+            <p>Mas especificaciones</p>
+            <ul>
+                <li>Colores</li>
+                <li>Blanco</li>
+                <li>Rojo</li>
+            </ul>
+        </details>        
+      </div>
+</section>
+
+ <!-- ==================CONTACTO ================== -->
+<section class="section" id="contacto">
+    <h2>Contacto</h2>
+    <div>
+      <h3>Ubicacion</h3>
+      <p>Colocar la direccion de tienda de venta de vestidos</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15211.92600399099!2d-63.14550499537395!3d-17.603613306356788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93f1e13a092a3479%3A0x4c6ebee683ada83c!2sPlaza%20principal%20Sat%C3%A9lite%20Norte!5e0!3m2!1ses-419!2sbo!4v1759370197922!5m2!1ses-419!2sbo" width="600" height="400" style="border:10;"></iframe>
+      
+      <h3>Tambien puede contactarnos por las redes sociales</h3>
+      <a href="https://www.WhatsApp.com" target="_blank">
+        <img src="data:image/jpeg;base64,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" width="50">
+      </a>
+      <a href="https://www.facebook.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="50">
+      </a>
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" width="50">
+      </a>
+      <a href="https://www.twitter.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" width="50">
+      </a>
+    </div>
+</section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>© 2025 KYS Style - Moda Femenina Elegante</p>
+  </footer>
+</body>
+</html>
